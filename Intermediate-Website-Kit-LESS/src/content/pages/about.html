@@ -1,0 +1,202 @@
+---
+title: "About | Code Stitch Web Designs"
+description: "Meta description for the page"
+permalink: "/about/"
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <link rel="preload" as="image" href="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | avif %}"/>
+    <link rel="preload" as="image" href="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | avif %}"/>
+    <link rel="stylesheet" href="/assets/css/about.css">
+{% endblock %}
+
+{% block body %}
+
+    <!-- ============================================ -->
+    <!--                   Banner                     -->
+    <!-- ============================================ -->
+
+    <div id="banner-712">
+        <div class="cs-container">
+            <span class="cs-int-title">ABOUT US</span>
+            <p class="cs-text">
+                Discover what makes us <span class="cs-highlight">different</span> and why we're dedicated to building websites that create a lasting <span class="cs-highlight">positive impact</span> on your business.
+            </p>
+        </div>
+
+        <div class="universe universe1"><span class="shooting-star"></span> <span class="shooting-star shooting-star2"></span>  <span class="star star1"></span> <span class="star star2"></span> <span class="star star3"></span> <span class="star star4"></span> <span class="star star5"></span> <span class="star star6"></span> <span class="star star7"></span> <span class="star star8"></span> <span class="star star9"></span> <span class="star star10"></span> <span class="star star11"></span> <span class="star star12"></span> <span class="star star13"></span></div>
+        <div class="universe universe2"> 
+            <span class="star star1"></span> <span class="star star2"></span> <span class="star star3"></span> <span class="star star4"></span> <span class="star star5"></span> <span class="star star6"></span> <span class="star star7"></span> <span class="star star8"></span> <span class="star star9"></span> <span class="star star10"></span> <span class="star star11"></span> <span class="star star12"></span> <span class="star star13"></span></div>
+        <div class="universe universe3"> 
+            <span class="star star1"></span> 
+            <span class="star star2"></span> 
+            <span class="star star3"></span> 
+            <span class="star star4"></span> 
+            <span class="star star6"></span> 
+            <span class="star star7"></span> 
+            <span class="star star8"></span> 
+            <span class="star star9"></span> 
+            <span class="star star10"></span> 
+            <span class="star star11"></span> 
+            <span class="star star12"></span> 
+            <span class="star star13"></span>
+        </div>
+
+        
+    </div>
+
+    
+                                
+                                
+    <!-- ============================================ -->
+    <!--                 Side By Side                 -->
+    <!-- ============================================ -->
+
+    <section id="RPsbs-313">
+        <div class="cs-container">
+            <!-- Left Image Section -->
+            <div class="cs-image-group">
+                <picture class="cs-picture cs-picture1">
+                    <!--Mobile Image-->
+                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | avif %}" type="image/avif">
+                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | webp %}" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | jpeg %}" type="image/jpeg">
+                    <!--Tablet Image-->
+                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 802, height: 892 }) | avif %}" type="image/avif">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 802, height: 892 }) | webp %}" type="image/webp">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 802, height: 892 }) | jpeg %}" type="image/jpeg">
+                    <!--Desktop Image-->
+                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | avif %}" type="image/avif">
+                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | webp %}" type="image/webp">
+                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | jpeg %}" type="image/jpeg">
+                    <img src="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | jpeg %}" alt="lawyers" width="522" height="581" decoding="async">
+                </picture>
+                <picture class="cs-picture cs-picture2">
+                    <!--Mobile Image-->
+                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 366, height: 354 }) | avif %}" type="image/avif">
+                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 366, height: 354 }) | webp %}" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 366, height: 354 }) | jpeg %}" type="image/jpeg">
+                    <!--Tablet Image-->
+                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 600, height: 578 }) | avif %}" type="image/avif">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 600, height: 578 }) | webp %}" type="image/webp">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 600, height: 578 }) | jpeg %}" type="image/jpeg">
+                    <!--Desktop Image-->
+                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | avif %}" type="image/avif">
+                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | webp %}" type="image/webp">
+                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | jpeg %}" type="image/jpeg">
+                    <img src="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | jpeg %}" alt="gavel" width="390" height="376" loading="lazy" decoding="async">
+                </picture>
+            </div>
+            <!-- Right Content Section-->
+            <div class="cs-content">
+                <span class="cs-topper">OUR STORY</span>
+                <h2 class="cs-title">BUILDING BETTER WEBSITES THROUGH DATA-DRIVEN DESIGN</h2>
+                <p class="cs-text">
+                    South Austin Web Designs was born from a simple realization: small businesses deserve the same level of technical excellence that powers enterprise platforms. As a data engineer managing complex integrations and automated systems for a Fortune 500 company by day, I saw firsthand how powerful well-architected digital solutions could be. I started this business to bring that same precision, performance, and attention to detail to small business websites.
+                </p>
+                <p class="cs-text">
+                    
+I don't use templates or drag-and-drop builders. Every site I create is hand-coded from the ground up using clean, semantic HTML, CSS, and JavaScript. This approach means faster load times, better SEO, stronger security, and websites that actually convert visitors into customers. Whether you're a local restaurant, boutique, or service provider, you get the same systematic, data-informed approach I use managing 200+ automated pipelines and leading technical teams. Your business deserves more than a cookie-cutter website. It deserves a digital foundation built to perform and built to last.
+                </p>
+                
+                <a href="/contact/" class="cs-button-solid">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- ============================================ -->
+    <!--                 Why Choose Us                -->
+    <!-- ============================================ -->
+
+    <section id="why-choose-1662">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">OUR VALUES</span>
+                <h2 class="cs-title">THE PRINCIPLES THAT GUIDE OUR WORK</h2>
+            </div>
+            <div class="cs-wrapper">
+                <ul class="cs-card-group">
+                    <li class="cs-item">
+                        <span class="cs-item-number">01</span>
+                        <div class="cs-item-wrapper">
+                            <h3 class="cs-h3">
+                                SMALL BUSINESS FIRST
+                            </h3>
+                            <p class="cs-item-text">
+                                Your success drives every decision we make. We believe small businesses are the backbone of our communities and deserve digital tools that help them compete and thrive in their markets.
+                            </p>
+                        </div>
+                        
+                    </li>
+                    <li class="cs-item">
+                        <span class="cs-item-number">03</span>
+                        <div class="cs-item-wrapper">
+                            <h3 class="cs-h3">
+                                CONTINUOUS IMPROVEMENT
+                            </h3>
+                            <p class="cs-item-text">
+                                Launch day is just the beginning. We monitor performance, analyze user behavior, and refine your site based on real data. Your website gets better over time, not stale.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="cs-item">
+                        <span class="cs-item-number">05</span>
+                        <div class="cs-item-wrapper">
+                            <h3 class="cs-h3">
+                                LOCAL ROOTS
+                            </h3>
+                            <p class="cs-item-text">
+                                We're invested in the Austin business community and understand what local customers expect. Supporting local businesses isn't just our work—it's our purpose.
+                            </p>
+                        </div>
+                    </li>
+                    
+                </ul>
+                <ul class="cs-card-group">
+                    <li class="cs-item">
+                        <span class="cs-item-number">02</span>
+                        <div class="cs-item-wrapper">
+                            <h3 class="cs-h3">
+                                HONEST COMMUNICATION
+                            </h3>
+                            <p class="cs-item-text">
+                               No jargon, no upselling, no runarounds. We explain what your website needs, what it doesn't, and why. You'll always know where your project stands and what comes next.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="cs-item">
+                        <span class="cs-item-number">04</span>
+                        <div class="cs-item-wrapper">
+                            <h3 class="cs-h3">
+                               PARTNERSHIP APPROACH
+                            </h3>
+                            <p class="cs-item-text">
+                                You're not just a client, you're a collaborator. We bring technical expertise, you bring business knowledge. Together we build something that truly serves your customers and goals.
+                            </p>
+                        </div>
+                    </li>
+                    <li class="cs-item">
+                        <span class="cs-item-number">06</span>
+                        <div class="cs-item-wrapper">
+                            <h3 class="cs-h3">
+                                ACCESSIBILITY MATTERS
+                            </h3>
+                            <p class="cs-item-text">
+                                Every customer deserves a great experience, regardless of device, connection speed, or ability. We build sites that work beautifully for everyone, because that's good business and the right thing to do.
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </section>
+                                
+                                    
+
+    {% include 'sections/cta.html' %}
+
+{% endblock %}

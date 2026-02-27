@@ -1,0 +1,1161 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// PAGE STYLES
+// Interior pages have their own stylesheet for styles that only exist on
+// that page. Any styles shared between pages, including repeated sections,
+// should go into root.less
+// ─────────────────────────────────────────────────────────────────────────────
+
+
+/*-- -------------------------- -->
+<---          Banner            -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #banner-712 {
+        /* 175px - 200px top */
+        padding: clamp(10.9375rem, 15vw, 13rem) (16/16rem) (150/16rem);
+        position: relative;
+        z-index: 1;
+
+        &:before {
+            /* background color */
+            content: '';
+            width: 100%;
+            height: 100%;
+            background: var(--primary);
+            opacity: 1;
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .cs-container {
+            text-align: center;
+            width: 100%;
+            max-width: (1280/16rem);
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: (16/16rem);
+        }
+
+        .cs-int-title {
+            /* 39px - 61px */
+            font-size: clamp(2.4375rem, 6.4vw, 3.8125rem);
+            font-weight: 900;
+            line-height: 1.2em;
+            text-align: inherit;
+            margin: 0;
+            color: var(--bodyTextColorWhite);
+            position: relative;
+            font-family: Outfit;
+            font-weight: 900;
+        }
+
+        .cs-text {
+            /* 16px - 20px */
+            font-size: clamp(1.5rem, 1.5vw, 1.25rem);
+            line-height: 1.5em;
+            text-align: left;
+            margin: 0;
+            color: var(--bodyTextColorWhite);
+            max-width: (600/16rem);
+            font-family: 'DM Sans';
+            font-weight: 500;
+
+            .cs-highlight {
+                color: var(--secondary);
+                font-weight: 700;
+            }
+        }
+
+        .cs-background {
+            width: 100%;
+            height: 100%;
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+
+            &:before {
+                /* background color overlay */
+                content: "";
+                position: absolute;
+                display: block;
+                height: 100%;
+                width: 100%;
+                background: #000;
+                opacity: 0.75;
+                top: 0;
+                left: 0;
+                z-index: 1;
+            }
+
+        }
+    }
+}
+
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+    #banner-712 {
+        .cs-container {
+            flex-direction: row;
+            align-items: center;
+        }
+
+        .cs-int-title {
+            flex: 0 0 auto;
+        }
+
+        .cs-text {
+            text-align: left;
+            margin-left: auto;
+        }
+
+        .cs-background {
+            &:before {
+                opacity: 1;
+                background: linear-gradient(
+                    90.01deg,
+                    rgba(0, 0, 0, 0.9) 16.86%,
+                    rgba(0, 0, 0, 0) 100%
+                );
+            }
+        }
+    }
+}
+
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+    body.dark-mode {
+        #banner-712 {
+            background: linear-gradient(145deg, var(--dark) 0%, var(--dark) 55%, rgba(255, 120, 30, 0.2) 100%);
+
+            &:before {
+                opacity: 0.6;
+            }
+        }
+
+
+        .universe1 {
+            height: 50%;
+            width: 100%;
+            left: -18.75rem;
+        }
+
+        .universe2 {
+            position: absolute;
+            width: 100%;
+            height: 40%;
+            left: 0% !important;
+            top: 30% !important;
+            -webkit-transform: scaleX(-1);
+            -ms-transform: scaleX(-1);
+            transform: scaleX(-1);
+        }
+
+        .universe3 {
+            position: absolute;
+            width: 100%;
+            height: 50%;
+            left: 0% !important;
+            top: 20% !important;
+            -webkit-transform: scaleY(-1);
+            -ms-transform: scaleY(-1);
+            transform: scaleY(-1);
+        }
+
+        .star {
+            width: 2px;
+            height: 2px;
+            border-radius: 50%;
+            background-color: #fff;
+            position: absolute;
+            opacity: 0.5;
+            display: block;
+        }
+
+        .star1 {
+            top: 2%;
+            left: 25%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 3s;
+            animation-duration: 6s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            
+        }
+
+        .star2 {
+            top: 1.3%;
+            left: 48%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 2s;
+            animation-duration: 4s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.5s;
+            animation-delay: 0.5s;
+        }
+
+        .star3 {
+            top: 20%;
+            left: 36%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 4s;
+            animation-duration: 8s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 1s;
+            animation-delay: 1s;
+        }
+
+        .star4 {
+            top: 17%;
+            left: 5%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 4s;
+            animation-duration: 7s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.8s;
+            animation-delay: 0.8s;
+        }
+
+        .star5 {
+            top: 11%;
+            right: 19%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 4s;
+            animation-duration: 8s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.2s;
+            animation-delay: 0.2s;
+        }
+
+        .star6 {
+            top: 4%;
+            right: 24%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 3s;
+            animation-duration: 3s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.9s;
+            animation-delay: 0.9s;
+        }
+
+        .star7 {
+            top: 3%;
+            left: 29%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 5s;
+            animation-duration: 5s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 1.2s;
+            animation-delay: 1.2s;
+        }
+
+        .star8 {
+            top: 18%;
+            left: 56%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 3s;
+            animation-duration: 7s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.4s;
+            animation-delay: 0.4s;
+        }
+
+        .star9 {
+            top: 31%;
+            left: 57%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 4s;
+            animation-duration: 4s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.1s;
+            animation-delay: 0.1s;
+        }
+
+        .star10 {
+            top: 27%;
+            left: 12%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 4s;
+            animation-duration: 4s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.2s;
+            animation-delay: 0.2s;
+        }
+
+        .star11 {
+            top: 7%;
+            right: 31%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 3s;
+            animation-duration: 3s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 1.4s;
+            animation-delay: 1.4s;
+        }
+
+        .star12 {
+            top: 35%;
+            right: 12%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 4.5s;
+            animation-duration: 4.5s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 1.1s;
+            animation-delay: 1.1s;
+        }
+
+        .star13 {
+            top: 12%;
+            right: 25%;
+            -webkit-animation: starFlicker;
+            animation: starFlicker;
+            -webkit-animation-duration: 3.3s;
+            animation-duration: 3.3s;
+            -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            -webkit-animation-fill-mode: forwards;
+            animation-fill-mode: forwards;
+            -webkit-animation-delay: 0.7s;
+            animation-delay: 0.7s;
+        }
+
+        @-webkit-keyframes starFlicker {
+            0% {
+                opacity: 0.2;
+            }
+
+            50% {
+                opacity: 0.8;
+            }
+
+            100% {
+                opacity: 0.2;
+            }
+        }
+
+        @keyframes starFlicker {
+            0% {
+                opacity: 0.2;
+            }
+
+            50% {
+                opacity: 0.8;
+            }
+
+            100% {
+                opacity: 0.2;
+            }
+        }
+
+    }
+}                             
+                                
+
+/*-- -------------------------- -->
+<---       Side By Side         -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #RPsbs-313 {
+        padding: var(--sectionPadding2);
+        background-color: var(--bodyTextColorWhite);
+
+        .cs-container {
+            width: 100%;
+            max-width: (1280/16rem);
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            /* 48px - 64px */
+            gap: clamp(3rem, 6vw, 4rem);
+        }
+
+        .cs-content {
+            /* set text align to left if content needs to be left aligned */
+            text-align: left;
+            width: 100%;
+            max-width: (700/16rem);
+            display: flex;
+            flex-direction: column;
+            /* centers content horizontally, set to flex-start to left align */
+            align-items: flex-start;
+        }
+
+        .cs-topper {
+            color: var(--secondary);
+            font-family: Outfit;
+            font-weight: 700;
+        }
+
+        .cs-title {
+            color: black;
+            font-family: Outfit;
+            font-weight: 900;
+            font-size: clamp(1.9375rem, 3.9vw, 3rem);
+        }
+
+        .cs-text {
+            margin-bottom: (16/16rem);
+            &:last-of-type {
+                margin-bottom: (32/16rem);
+            }
+            color: black;
+            font-family: 'DM Sans';
+            font-weight: 500;
+        }
+
+        .cs-name {
+            font-size: (16/16rem);
+            line-height: 1.2em;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin: 0 0 (4/16rem);
+            color: var(--headerColor);
+            display: block;
+        }
+
+        .cs-job {
+            font-size: (14/16rem);
+            line-height: 1.5em;
+            color: #767676;
+            display: block;
+        }
+
+        .cs-quote-icon {
+            /* 60px - 136px */
+            width: clamp(3.75rem, 10vw, 8.5rem);
+            height: auto;
+            position: absolute;
+            bottom: (0/16rem);
+            /* 16px - 32px */
+            right: clamp(1rem, 4vw, 2rem);
+        }
+
+        .cs-image-group {
+            /* scaling the font size with the view width */
+            font-size: ~"min(2.31vw, .7em)";
+            /* using ems so we can use font size to scale the whole section */
+            width: (631/16em);
+            height: (636/16em);
+            position: relative;
+        }
+
+        .cs-picture {
+            border-radius: (24/16em);
+            /* clips img tag corners */
+            overflow: hidden;
+            position: absolute;
+            display: block;
+
+            img {
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 100%;
+                width: 100%;
+                /* makes image act like a background image */
+                object-fit: cover;
+            }
+        }
+
+        .cs-picture1 {
+            width: (522/16em);
+            height: (581/16em);
+            left: 0;
+            top: 0;
+        }
+
+        .cs-picture2 {
+            width: (414/16em);
+            height: (400/16em);
+            background-color: #fff;
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 40px;
+            /* 6px - 12px */
+            border: clamp(0.375em, 1.5vw, 0.75em) solid #fff;
+            right: 0;
+            bottom: 0;
+        }
+
+        .cs-button-solid {
+            margin-top: (16/16rem);
+            font-family: Outfit;
+            font-weight: 700;
+        }
+    }
+}
+
+/* Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+    #RPsbs-313 {
+        .cs-container {
+            flex-flow: row;
+            justify-content: space-between;
+            gap: (52/16rem);
+        }
+
+        .cs-image-group {
+            font-size: ~"min(1.2vw, 1em)";
+            flex: none;
+        }
+
+        .cs-content {
+            margin: 0;
+        }
+    }
+}
+
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+    body.dark-mode {
+        #RPsbs-313 {
+            .cs-image-group {
+                &:before,
+                &:after {
+                    background: var(--accent);
+                }
+            }
+
+            .cs-picture2 {
+                background-color: var(--dark);
+                /* 6px - 12px */
+                border: clamp(0.375em, 1.5vw, 0.75em) solid var(--dark);
+            }
+
+            .cs-topper {
+                color: var(--primaryLight);
+            }
+
+            .cs-title,
+            .cs-text,
+            .cs-h3,
+            .cs-quote-text,
+            .cs-name {
+                color: var(--bodyTextColorWhite);
+            }
+
+            .cs-quote {
+                background-color: var(--accent);
+            }
+
+            .cs-job {
+                color: var(--bodyTextColorWhite);
+                opacity: 0.8;
+            }
+
+            .cs-quote-icon {
+                opacity: 0.2;
+            }
+        }
+    }
+}
+                                
+/*-- -------------------------- -->
+<---          Services          -->
+<--- -------------------------- -*/
+
+/* Mobile - 360px */
+@media only screen and (min-width: 0rem) {
+    #services-1303 {
+        padding: var(--sectionPadding2);
+        position: relative;
+        z-index: 10;
+        background-color: white;
+
+        .cs-container {
+            width: 100%;
+            max-width: (1280/16rem);
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            /* 48px - 64px */
+            gap: clamp(3rem, 6vw, 4rem);
+        }
+
+        .cs-content {
+            /* set text align to left if content needs to be left aligned */
+            text-align: left;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            /* centers content horizontally, set to flex-start to left align */
+            align-items: flex-start;
+        }
+
+        .cs-title {
+            max-width: 20ch;
+            color: black;
+            font-family: Outfit;
+            font-weight: 900;
+        }
+
+        .cs-topper {
+            color: var(--secondary);
+            font-family: Outfit;
+            font-weight: 700;
+        }
+
+        .cs-text {
+            font-family: 'DM Sans';
+            font-weight: 500;
+        }
+
+        .cs-card-group {
+            width: 100%;
+            max-width: (1280/16rem);
+            margin: 0;
+            padding: 0 (16/16rem);
+            /* prevents padding and border from affecting height and width */
+            //box-shadow: 0px 4px 35px 0px rgba(0, 0, 0, 0.05);
+            box-sizing: border-box;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            position: relative;
+            z-index: 15;
+            gap: clamp(1rem, 2.5vw, 1.5rem); /* adjust values to taste */
+        }
+
+        .cs-item {
+            text-align: left;
+            list-style: none;
+            width: 100%;
+            box-sizing: border-box;
+            grid-column: span 12;
+            transition:
+                background-color 0.3s,
+                border-color 0.3s;
+
+            &:last-of-type {
+                border-bottom: none;
+            }
+            background-color: #F8F9FA;
+            border: 1px solid #e8e8e8;
+            border-radius: 8px;
+        }
+
+        .cs-link {
+            text-decoration: none;
+            /* 24px - 60px top & Bottom */
+            /* 24px - 16px top & Bottom */
+            padding: clamp(1.5rem, 5.3vw, 2rem) clamp(1rem, 2.7vw, 2.5rem);
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .cs-icon {
+            /* 32px - 40px */
+            height: clamp(2rem, 4vw, 2.5rem);
+            width: auto;
+            margin: 0 0 (16/16rem) 0;
+        }
+
+        .cs-h3 {
+            /* 20px - 25px */
+            font-size: clamp(1.25rem, 2vw, 1.5625rem);
+            font-weight: 700;
+            text-align: inherit;
+            line-height: 1.2em;
+            margin: 0 0 (12/16rem) 0;
+            color: black;
+            transition: color 0.3s;
+            font-family: Outfit;
+            font-weight: 700;
+        }
+
+        .cs-item-text {
+            /* 14px - 16px */
+            font-size: clamp(0.875rem, 1.5vw, 1rem);
+            text-align: inherit;
+            line-height: 1.5em;
+            margin: 0;
+            color: var(--bodyTextColor);
+            transition:
+                color 0.3s,
+                opacity 0.3s;
+        }
+    }
+}
+
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+    #services-1303 {
+        .cs-content {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: (48/16rem);
+        }
+
+        .cs-title {
+            margin: 0;
+        }
+
+        .cs-flex-group {
+            width: 50%;
+            /* prevents flexbox from squishing it */
+            flex: none;
+        }
+
+        .cs-item {
+            grid-column: span 4;
+
+            &:nth-of-type(3),
+            &:nth-of-type(6) {
+                border-right: none;
+            }
+
+            &:nth-of-type(4),
+            &:nth-of-type(5) {
+                border-bottom: none;
+            }
+        }
+    }
+}
+
+/* Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+    #services-1303 {
+        .cs-card-group {
+            padding: 0;
+        }
+
+        .cs-item {
+            &:hover {
+                background-color: var(--primary);
+
+                .cs-h3,
+                .cs-item-text {
+                    color: var(--bodyTextColorWhite);
+                }
+
+                .cs-item-text {
+                    opacity: 0.8;
+                }
+            }
+
+            &:last-of-type {
+                border: none;
+            }
+        }
+    }
+}
+
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+    body.dark-mode {
+        #services-1303 {
+            .cs-title,
+            .cs-text {
+                color: var(--bodyTextColorWhite);
+            }
+
+            .cs-text {
+                opacity: 0.8;
+            }
+
+            .cs-card-group {
+                background-color: rgba(0, 0, 0, 0.3);
+            }
+
+            .cs-item {
+                border-color: rgba(255, 255, 255, 0.1);
+                &:hover {
+                    background-color: rgba(0, 0, 0, 0.6);
+                    border-color: rgba(0, 0, 0, 0.6);
+                }
+            }
+
+            .cs-h3,
+            .cs-item-text {
+                color: var(--bodyTextColorWhite);
+            }
+
+            .cs-item-text {
+                opacity: 0.8;
+            }
+        }
+    }
+}
+
+                                
+
+
+/*-- -------------------------- -->
+<---          Services          -->
+<--- -------------------------- -*/
+
+/* Mobile */
+@media only screen and (min-width: 0rem) {
+	#services-2379 {
+		padding: var(--sectionPadding2);
+		//background-color: var(--bodyTextColorWhite);
+
+		.cs-container {
+			width: 100%;
+			max-width: (1280/16rem);
+			margin: auto;
+			//padding: (24/16rem) (16/16rem);
+			//background-color: #fff;
+			border-radius: (16/16rem);
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			gap: (16/16rem);
+		}
+
+		.cs-content {
+			/* set text align to left if content needs to be left aligned */
+			text-align: left;
+			width: 100%;
+			max-width: 34.5rem;
+			display: flex;
+			flex-direction: column;
+			/* centers content horizontally, set to flex-start to left align */
+			align-items: flex-start;
+		}
+
+		.cs-title {
+			margin-bottom: (24/16rem);
+            color: black;
+            font-family: Outfit;
+            font-weight: 900;
+            font-size: clamp(1.9375rem, 3.9vw, 3rem);
+		}
+
+		.cs-text {
+			margin-bottom: (16/16rem);
+            font-family: 'DM Sans';
+            font-weight: 500;
+            line-height: 1.5em;
+
+			&:last-of-type {
+				margin-bottom: (32/16rem);
+			}
+		}
+
+        .cs-topper {
+            font-family: Outfit;
+            color: var(--secondary)
+        }
+
+        .cs-button-solid {
+            font-size: (16/16rem);
+            /* 46px - 56px */
+            line-height: clamp(2.875em, 5.5vw, 3.5em);
+            text-decoration: none;
+	    	font-weight: 700;
+            font-family: Outfit;
+	        text-align: center;
+            margin: 0;
+            color: #fff;
+            min-width: (150/16rem);
+            padding: 0 (24/16rem);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: var(--secondary);
+            display: inline-block;
+            position: relative;
+            z-index: 1;
+            /* prevents padding from adding to the width */
+            box-sizing: border-box;
+
+            &:before {
+                content: '';
+                position: absolute;
+                height: 100%;
+                width: 0%;
+                background: #000;
+                opacity: 1;
+                top: 0;
+                left: 0;
+                z-index: -1;
+                border-radius: (4/16rem);
+                transition: width .3s;
+            }
+
+            &:hover {
+                &:before {
+                    width: 100%;
+                }
+            }
+        }
+
+
+		.cs-button-solid {
+			/* changes on tablet */
+			display: none;
+		}
+
+		.cs-card-group {
+			width: 100%;
+			/* changes on tablet */
+			max-width: (490/16rem);
+			margin: 0;
+			padding: 0;
+			display: grid;
+			grid-template-columns: repeat(12, 1fr);
+			/* 16px - 20px */
+			gap: clamp(1rem, 2.5vw, 1.25rem);
+		}
+
+		.cs-item {
+			text-align: left;
+			list-style: none;
+			width: 100%;
+			margin: 0;
+			box-sizing: border-box;
+			/* 16px - 32px */
+			padding: clamp(1rem, 4vw, 2rem);
+            /* 120px - 140px */
+			//padding-top: clamp(7.5rem, 13vw, 8.75rem);
+			background-color: #F8F9FA;
+			border-radius: (16/16rem);
+			grid-column: span 12;
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+			text-align: left;
+			position: relative;
+		}
+
+		.cs-picture {
+			width: (20/16rem);
+			height: (20/16rem);
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			position: relative;
+			/* prevents flexbox from squishing it */
+			flex: none;
+			position: absolute;
+			top: (20/16rem);
+			right: (20/16rem);
+		}
+
+		.cs-icon {
+			width: 100%;
+			height: auto;
+			display: block;
+		}
+
+		.cs-h3 {
+			text-align: inherit;
+			/* 20px - 25px */
+			font-size: clamp(1.25rem, 2.4vw, 1.5625rem);
+			font-weight: 700;
+			line-height: 1.2em;
+			margin: 0;
+			margin-bottom: (16/16rem);
+			color: black;
+            font-family: Outfit;
+            font-weight: 700;
+		}
+
+		.cs-item-text {
+			text-align: inherit;
+			line-height: 1.5em;
+			margin: 0;
+			margin-bottom: (16/16rem);
+			color: black;
+            font-family: 'DM Sans';
+            font-weight: 500;
+		}
+
+		.cs-ul {
+			width: 100%;
+			margin: 0;
+			padding: 0;
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+			gap: (8/16rem);
+		}
+
+		.cs-li {
+			line-height: 1.5em;
+			list-style: none;
+			margin: 0;
+			padding: 0;
+			display: flex;
+			justify-content: flex-start;
+			align-items: flex-start;
+			gap: (12/16rem);
+			color: var(--bodyTextColor);
+            font-family: 'DM Sans';
+            font-weight: 500;
+		}
+
+		.cs-li-icon {
+			width: (19/16rem);
+			height: auto;
+			margin-top: (4/16rem);
+		}
+	}
+}
+
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+	#services-2379 {
+		.cs-container {
+			/* 32px - 48px */
+			//padding: clamp(2rem, 5vw, 3rem);
+			flex-direction: row;
+			align-items: flex-start;
+			gap: (48/16rem);
+		}
+
+		.cs-content {
+            width: 44%;
+            flex: none;
+            position: sticky;
+            top: 8rem; // adjust to taste — distance from viewport top
+            align-self: flex-start;
+        }
+
+		.cs-card-group {
+			max-width: none;
+		}
+
+		.cs-button-solid {
+			display: inline-block;
+		}
+	}
+}
+
+/* Small Desktop - 1024px */
+@media only screen and (min-width: 64rem) {
+	#services-2379 {
+		.cs-container {
+			/* 64px - 128px */
+			gap: clamp(4rem, 8.5vw, 8rem);
+		}
+
+		.cs-picture {
+			width: (120/16rem);
+			height: (120/16rem);
+		}
+	}
+}
+
+/* Dark Mode */
+@media only screen and (min-width: 0rem) {
+	body.dark-mode {
+		#services-2379 {
+			background-color: rgba(0, 0, 0, 0.2);
+
+			.cs-container {
+				background-color: var(--dark);
+			}
+
+			.cs-title {
+				&::before {
+					opacity: 0.2;
+				}
+			}
+
+			.cs-item {
+				background-color: rgba(0, 0, 0, 0.2);
+			}
+
+			.cs-h3,
+			.cs-item-text,
+			.cs-li {
+				color: var(--bodyTextColorWhite);
+			}
+
+			.cs-icon,
+			.cs-li-icon {
+				filter: grayscale(1) brightness(1000%);
+			}
+		}
+	}
+}
+                                                  
